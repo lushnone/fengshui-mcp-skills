@@ -56,7 +56,7 @@ Birth dates, birthplaces, and names are sent only when the chosen tool needs the
 
 This skill is maintained by Lushn (陆升), who studies traditional Chinese divination in the Shao lineage of Yijing scholarship. The line starts from Mei Hua Yi Shu and traces back to Shao Yong (Shao Kangjie, 1011–1077) of the Northern Song; in recent times it was taught by Shao Weihua and Shao Weizhong, and Shao Gang is the contemporary heir.
 
-The calculations follow how this lineage reads each method, checked line by line against the classic texts, so some steps may work differently from other schools. That is deliberate. A lineage, though, only explains where a method comes from. It does not make a result correct. Schools read the same chart differently, and software can still be wrong. If something looks off, write to us and we will go back to the source text.
+The calculations follow how this lineage reads each method, checked line by line against the classic texts. Schools of Chinese divination each weigh things differently, and this is one reading among them. We set down where each step comes from so a learner can compare it with their own. If you read a chart differently, we would like to hear from you.
 
 ## Languages
 
