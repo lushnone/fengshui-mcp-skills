@@ -1,69 +1,69 @@
-# Feng Shui MCP Skill
+# 风水 MCP 技能
 
-[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md)
 
-A free skill for AI coding agents. It helps your agent answer questions about BaZi (four pillars), Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Mei Hua Yi Shu, Taiyi, Da Liu Ren, Xiao Liu Ren, the Chinese almanac, Feng Shui plates, Kangxi strokes, Chinese names, and annual hexagrams.
+一个免费的 AI 编程助手技能。它能帮你用八字排盘、紫微斗数、奇门遁甲、六爻、梅花易数、太乙、大六壬、小六壬、黄历、风水盘、康熙字典笔画、中文起名和值年卦等工具。
 
-## Install
+## 安装
 
-The installer is a Node CLI, and it declares Node.js 22.20 or later. Run this in your project:
+安装器是一个 Node 命令行工具，它要求 Node.js 22.20 或更高版本。在项目目录执行：
 
 ```bash
 npx skills add lushnone/fengshui-mcp-skills
 ```
 
-The installer detects the coding agents on your machine and installs the skill for them. It works with more than 75 agents, including Claude Code, CodeBuddy, Cursor, GitHub Copilot, Windsurf, Codex, OpenCode, Gemini CLI, Cline, Roo Code, Trae, and Qoder.
+安装器会检测机器上已有的编程 Agent，并为它们安装技能。它支持 75 种以上 Agent，包括 Claude Code、CodeBuddy、Cursor、GitHub Copilot、Windsurf、Codex、OpenCode、Gemini CLI、Cline、Roo Code、Trae、Qoder 等。
 
 ```bash
-# Install for all projects
+# 安装到全局，供所有项目使用
 npx skills add lushnone/fengshui-mcp-skills -g
 
-# Install only for selected agents
+# 只安装到指定 Agent
 npx skills add lushnone/fengshui-mcp-skills -a claude-code -a cursor -a codebuddy
 
-# Install for all detected agents
+# 安装到所有检测到的 Agent
 npx skills add lushnone/fengshui-mcp-skills --all
 
-# See what is in the repository first
+# 先看仓库里有什么
 npx skills add lushnone/fengshui-mcp-skills --list
 ```
 
-## Connect
+## 连接
 
-One server URL gives you every tool:
+加一个地址就能用全部功能：
 
-1. Add `https://fengshui.tools/mcp` as an MCP server in your agent.
-2. Your agent opens a browser. Sign in with the email code sent by the site, then choose Allow.
-3. Close the browser and go back to your agent. It is connected. No API key and no copy and paste.
+1. 在 Agent 里添加 MCP 服务 `https://fengshui.tools/mcp`。
+2. Agent 会打开浏览器。用邮箱验证码登录，然后点「允许」。
+3. 关掉浏览器回到 Agent，连接就完成了。不需要 API key，也不用复制粘贴。
 
-If you would rather keep the tool list short, each tradition also has its own address, such as `https://fengshui.tools/mcp/bazi`. The full list is in `references/tool-catalog.md`.
+想让它只看到少量工具，也可以按术式分别添加，例如 `https://fengshui.tools/mcp/bazi`，完整清单见 `references/tool-catalog.md`。
 
-## Free credits
+## 免费额度
 
-A signed-in account gets 50 free credits every day, reset at 00:00 Asia/Shanghai. A normal chart call costs 1 credit. Larger chart calls cost 2 credits. Health checks and tool listing cost nothing. Paid plans and credit packs are at `https://fengshui.tools`.
+登录账号每天有 50 credits，按北京时间 00:00 重置。普通调用扣 1 credit，较重的排盘扣 2，健康检查和工具清单不扣。订阅与额度包见 `https://fengshui.tools`。
 
-## What you can ask
+## 可以问什么
 
-- Cast a BaZi chart or find a birth window from four pillars.
-- Build a Zi Wei Dou Shu chart or check transits.
-- Cast a Liu Yao, Mei Hua, Taiyi, Da Liu Ren, or Xiao Liu Ren reading.
-- Look up a day or month in the Chinese almanac, or find an annual hexagram.
-- Read a Feng Shui plate, check Kangxi strokes, score a Chinese name, or generate name candidates.
+- 排八字盘，或者用四柱反推可能的出生时段。
+- 排紫微斗数命盘，看流年。
+- 起六爻、梅花、太乙、大六壬、小六壬卦。
+- 查某天某月的黄历，或者查值年卦。
+- 看风水盘、查康熙字典笔画、测中文名、生成中文名候选。
 
-Traditional divination is cultural reference. The skill does not give verdicts about health, law, money, or safety.
+传统术数只作文化参考，不对健康、法律、金钱或安全下判断。
 
-Birth dates, birthplaces, and names are sent only when the chosen tool needs them.
+生日、出生地和姓名只在所选工具确实需要时才发送。
 
-## About
+## 关于我们
 
-This skill is maintained by Lushn (陆升), who studies traditional Chinese divination in the Shao lineage of Yijing scholarship. The line starts from Mei Hua Yi Shu and traces back to Shao Yong (Shao Kangjie, 1011–1077) of the Northern Song; in recent times it was taught by Shao Weihua and Shao Weizhong, and Shao Gang is the contemporary heir.
+这个技能由陆升（Lushn）维护。陆升所习术数启蒙于《梅花易数》，上承北宋邵雍（邵康节）的象数之学，近世经邵伟华、邵伟中诸先生讲学弘传，当代传人为邵刚。
 
-The calculations follow how this lineage reads each method, checked line by line against the classic texts. Schools of Chinese divination each weigh things differently, and this is one reading among them. We set down where each step comes from so a learner can compare it with their own. If you read a chart differently, we would like to hear from you.
+工具里的算法按师门讲法实现，再逐条对照古籍原文。术数一门，各家取用各有侧重，我们只是其中一路，把来路和依据写清楚，方便学习者自行对照。若你有不同的读法，也欢迎来信交流。
 
-- Lushn's site: https://lushn.one
-- Shao Gang's official site: https://shaogn.com and https://shaogn.cn
-- Study community on Reddit: [r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
+- 陆升的站：https://lushn.one
+- 邵刚师门官网：https://shaogn.com 、 https://shaogn.cn
+- Reddit 学习社区：[r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
 
-## License
+## 许可
 
-Free to use, copy, and modify.
+可免费使用、复制和修改。
