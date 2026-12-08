@@ -58,6 +58,10 @@ npx skills add lushnone/fengshui-mcp-skills --list
 
 工具裡的演算法按師門講法實作，再逐條對照古籍原文。術數一門，各家取用各有側重，我們只是其中一路，把來路與依據寫清楚，方便學習者自行對照。若你有不同的讀法，也歡迎來信交流。
 
+- 陸升的站：https://lushn.one
+- 邵剛師門官網：https://shaogn.com
+- Reddit 學習社群：[r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
+
 ## 語言
 
 - [English](README.md)

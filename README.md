@@ -58,6 +58,10 @@ This skill is maintained by Lushn (陆升), who studies traditional Chinese divi
 
 The calculations follow how this lineage reads each method, checked line by line against the classic texts. Schools of Chinese divination each weigh things differently, and this is one reading among them. We set down where each step comes from so a learner can compare it with their own. If you read a chart differently, we would like to hear from you.
 
+- Lushn's site: https://lushn.one
+- Shao Gang's official site: https://shaogn.com
+- Study community on Reddit: [r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
+
 ## Languages
 
 - [English](README.md)
