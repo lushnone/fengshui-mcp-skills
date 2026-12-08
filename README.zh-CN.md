@@ -1,5 +1,7 @@
 # 风水 MCP 技能
 
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+
 一个免费的 AI 编程助手技能。它能帮你用八字排盘、紫微斗数、奇门遁甲、六爻、梅花易数、太乙、大六壬、小六壬、黄历、风水盘、康熙字典笔画、中文起名和值年卦等工具。
 
 ## 安装
@@ -61,12 +63,6 @@ npx skills add lushnone/fengshui-mcp-skills --list
 - 陆升的站：https://lushn.one
 - 邵刚师门官网：https://shaogn.com 、 https://shaogn.cn
 - Reddit 学习社区：[r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
-
-## 语言
-
-- [English](README.md)
-- [简体中文](README.zh-CN.md)
-- [繁體中文](README.zh-TW.md)
 
 ## 许可
 

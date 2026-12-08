@@ -1,5 +1,7 @@
 # Feng Shui MCP Skill
 
+[English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
+
 A free skill for AI coding agents. It helps your agent answer questions about BaZi (four pillars), Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Mei Hua Yi Shu, Taiyi, Da Liu Ren, Xiao Liu Ren, the Chinese almanac, Feng Shui plates, Kangxi strokes, Chinese names, and annual hexagrams.
 
 ## Install
@@ -61,12 +63,6 @@ The calculations follow how this lineage reads each method, checked line by line
 - Lushn's site: https://lushn.one
 - Shao Gang's official site: https://shaogn.com and https://shaogn.cn
 - Study community on Reddit: [r/Shaoyong](https://www.reddit.com/r/Shaoyong/)
-
-## Languages
-
-- [English](README.md)
-- [简体中文](README.zh-CN.md)
-- [繁體中文](README.zh-TW.md)
 
 ## License
 
