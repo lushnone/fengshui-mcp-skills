@@ -1,6 +1,6 @@
 # Supported tools
 
-Add the endpoints you need as MCP servers in your agent. Base URL: `https://fengshui.tools`.
+Add `https://fengshui.tools/mcp` as an MCP server and every tool below is available. Each row also has its own endpoint, for agents that should see a smaller tool list.
 
 | Endpoint | Tools | What it does | English examples | 简体示例 | 繁體範例 |
 |---|---|---|---|---|---|

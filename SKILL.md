@@ -52,6 +52,8 @@ Do not use this skill for medical, legal, financial, or safety decisions. Tradit
 
 ## Endpoints
 
+One server at `https://fengshui.tools/mcp` exposes every tool below. The per-tradition addresses are optional, for clients that should see only one tradition.
+
 | Endpoint | Tools | What it is for |
 |---|---|---|
 | `/mcp/bazi` | `bazi_compute`, `bazi_reverse`, `bazi_luck`, `bazi_dayun`, `bazi_yunshi_curve` | Natal BaZi chart, reverse lookup, life phases, fortune curve |
@@ -79,7 +81,7 @@ The list of supported tools is in `references/tool-catalog.md`.
 
 1. Decide which endpoint matches the question. Ask for missing inputs before calling, and tell the user which inputs the service needs.
 2. Authorize with OAuth 2.1 and PKCE. Steps and discovery URLs are in `references/oauth.md`. Send the access token as `Authorization: Bearer <token>`.
-3. Call `initialize` on `https://fengshui.tools/mcp/{slug}`, then `tools/list`. Read field names and types from the returned `inputSchema` before calling a tool.
+3. Call `initialize` on `https://fengshui.tools/mcp`, then `tools/list`. Read field names and types from the returned `inputSchema` before calling a tool.
 4. Call `tools/call` with the tool name and the collected arguments. One endpoint exposes only its own tools.
 5. Explain the returned data in the user's language. Report the inputs used, name the chart fields you actually received, and keep conclusions conditional. Do not invent numbers that the tool did not return.
 
@@ -87,7 +89,7 @@ The list of supported tools is in `references/tool-catalog.md`.
 
 When a user asks how to connect, give these three steps:
 
-1. Add an MCP server in the client, for example `https://fengshui.tools/mcp/bazi`. Choose OAuth 2.1 with PKCE if asked.
+1. Add the MCP server `https://fengshui.tools/mcp` in the client. Choose OAuth 2.1 with PKCE if asked.
 2. The client opens a browser. The user signs in with the email code and chooses Allow.
 3. The user closes the browser and returns to the client. The connection is ready and no API key was copied.
 

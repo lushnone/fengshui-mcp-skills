@@ -4,7 +4,7 @@ A free skill for AI coding agents. It helps your agent answer questions about Ba
 
 ## Install
 
-Requires Node.js 22.20 or later. Run this in your project:
+The installer is a Node CLI, and it declares Node.js 22.20 or later. Run this in your project:
 
 ```bash
 npx skills add lushnone/fengshui-mcp-skills
@@ -28,11 +28,13 @@ npx skills add lushnone/fengshui-mcp-skills --list
 
 ## Connect
 
-Connect once, then use the skill in any chat:
+One server URL gives you every tool:
 
-1. Add `https://fengshui.tools/mcp/bazi` as an MCP server in your agent. Add the other endpoints you need from `references/tool-catalog.md`.
+1. Add `https://fengshui.tools/mcp` as an MCP server in your agent.
 2. Your agent opens a browser. Sign in with the email code sent by the site, then choose Allow.
 3. Close the browser and go back to your agent. It is connected. No API key and no copy and paste.
+
+If you would rather keep the tool list short, each tradition also has its own address, such as `https://fengshui.tools/mcp/bazi`. The full list is in `references/tool-catalog.md`.
 
 ## Free credits
 

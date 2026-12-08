@@ -4,7 +4,7 @@
 
 ## 安装
 
-需要 Node.js 22.20 或更高版本。在项目目录执行：
+安装器是一个 Node 命令行工具，它要求 Node.js 22.20 或更高版本。在项目目录执行：
 
 ```bash
 npx skills add lushnone/fengshui-mcp-skills
@@ -28,11 +28,13 @@ npx skills add lushnone/fengshui-mcp-skills --list
 
 ## 连接
 
-只需连接一次，之后在任何对话里都能用：
+加一个地址就能用全部功能：
 
-1. 在 Agent 里添加 MCP 服务 `https://fengshui.tools/mcp/bazi`。需要其它功能时，再从 `references/tool-catalog.md` 里添加对应地址。
+1. 在 Agent 里添加 MCP 服务 `https://fengshui.tools/mcp`。
 2. Agent 会打开浏览器。用邮箱验证码登录，然后点「允许」。
 3. 关掉浏览器回到 Agent，连接就完成了。不需要 API key，也不用复制粘贴。
+
+想让它只看到少量工具，也可以按术式分别添加，例如 `https://fengshui.tools/mcp/bazi`，完整清单见 `references/tool-catalog.md`。
 
 ## 免费额度
 
