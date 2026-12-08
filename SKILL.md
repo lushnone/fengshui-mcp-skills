@@ -73,13 +73,13 @@ Do not use this skill for medical, legal, financial, or safety decisions. Tradit
 | `/mcp/naming-pen` | `naming_pen_generate` | Generate pen-name candidates |
 | `/mcp/zhinian-gua` | `zhinian_annual_hexagram` | Annual hexagram for a historical year |
 
-The full keyword map with three-language trigger words is in `references/tool-catalog.md`.
+The list of supported tools is in `references/tool-catalog.md`.
 
 ## Workflow
 
 1. Decide which endpoint matches the question. Ask for missing inputs before calling, and tell the user which inputs the service needs.
 2. Authorize with OAuth 2.1 and PKCE. Steps and discovery URLs are in `references/oauth.md`. Send the access token as `Authorization: Bearer <token>`.
-3. Call `initialize` on `https://fengshui.tools/mcp/{slug}`, then `tools/list`. Use the returned `inputSchema` for the exact field names and types. Never rely on a hand-written parameter table, because the service is the source of truth.
+3. Call `initialize` on `https://fengshui.tools/mcp/{slug}`, then `tools/list`. Read field names and types from the returned `inputSchema` before calling a tool.
 4. Call `tools/call` with the tool name and the collected arguments. One endpoint exposes only its own tools.
 5. Explain the returned data in the user's language. Report the inputs used, name the chart fields you actually received, and keep conclusions conditional. Do not invent numbers that the tool did not return.
 

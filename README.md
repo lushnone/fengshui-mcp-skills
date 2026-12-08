@@ -1,63 +1,60 @@
 # Feng Shui MCP Skill
 
-A free skill that teaches a coding agent how to use the public MCP services at fengshui.tools. It supplies the trigger words, the endpoint map, the sign-in flow, and the usage rules. Tool parameters are always read from the service itself, so the skill never keeps a second parameter list that can drift out of date.
+A free skill for AI coding agents. It helps your agent answer questions about BaZi (four pillars), Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Mei Hua Yi Shu, Taiyi, Da Liu Ren, Xiao Liu Ren, the Chinese almanac, Feng Shui plates, Kangxi strokes, Chinese names, and annual hexagrams.
 
 ## Install
 
-Requires Node.js 22.20 or later. Run this from your project:
+Requires Node.js 22.20 or later. Run this in your project:
 
 ```bash
 npx skills add lushnone/fengshui-mcp-skills
 ```
 
-The installer detects the coding agents on your machine and installs the skill for each of them. It works with more than 75 agents, including Claude Code, CodeBuddy, Cursor, GitHub Copilot, Windsurf, Codex, OpenCode, Gemini CLI, Cline, Roo Code, Trae, and Qoder.
+The installer detects the coding agents on your machine and installs the skill for them. It works with more than 75 agents, including Claude Code, CodeBuddy, Cursor, GitHub Copilot, Windsurf, Codex, OpenCode, Gemini CLI, Cline, Roo Code, Trae, and Qoder.
 
 ```bash
-# Install for every project instead of the current one
+# Install for all projects
 npx skills add lushnone/fengshui-mcp-skills -g
 
 # Install only for selected agents
 npx skills add lushnone/fengshui-mcp-skills -a claude-code -a cursor -a codebuddy
 
-# Install for all detected agents without prompts
+# Install for all detected agents
 npx skills add lushnone/fengshui-mcp-skills --all
 
-# Preview what the repository contains
+# See what is in the repository first
 npx skills add lushnone/fengshui-mcp-skills --list
-
-# Try the skill without installing it
-npx skills use lushnone/fengshui-mcp-skills@fengshui-mcp
 ```
 
-## Connect after install
+## Connect
 
-No API key is needed. Connect in three steps:
+Connect once, then use the skill in any chat:
 
-1. Add an MCP server in your agent, for example `https://fengshui.tools/mcp/bazi`. Choose OAuth 2.1 with PKCE if the client asks for a flow.
-2. The agent opens a browser window. Sign in with the email code sent by the site, then choose Allow to approve the client.
-3. Close the browser and return to the agent. It is connected, and the agent can read the daily free credits from your account.
+1. Add `https://fengshui.tools/mcp/bazi` as an MCP server in your agent. Add the other endpoints you need from `references/tool-catalog.md`.
+2. Your agent opens a browser. Sign in with the email code sent by the site, then choose Allow.
+3. Close the browser and go back to your agent. It is connected. No API key and no copy and paste.
 
-Agents that support dynamic registration register themselves. If your client asks for a client id, use its OAuth login option and let it register, or ask the client vendor for its public client setup.
+## Free credits
 
-See `references/oauth.md` for the exact discovery URLs and token endpoints.
+A signed-in account gets 50 free credits every day, reset at 00:00 Asia/Shanghai. A normal chart call costs 1 credit. Larger chart calls cost 2 credits. Health checks and tool listing cost nothing. Paid plans and credit packs are at `https://fengshui.tools`.
 
-## What is included
+## What you can ask
 
-- `SKILL.md`: the skill itself, in English, with English, Simplified Chinese, and Traditional Chinese trigger words.
-- `references/tool-catalog.md`: all 18 MCP endpoints, their tool names, and three-language trigger words.
-- `references/oauth.md`: the standard sign-in flow, discovery URLs, token exchange, and common errors.
+- Cast a BaZi chart or find a birth window from four pillars.
+- Build a Zi Wei Dou Shu chart or check transits.
+- Cast a Liu Yao, Mei Hua, Taiyi, Da Liu Ren, or Xiao Liu Ren reading.
+- Look up a day or month in the Chinese almanac, or find an annual hexagram.
+- Read a Feng Shui plate, check Kangxi strokes, score a Chinese name, or generate name candidates.
 
-## Free use
+Traditional divination is cultural reference. The skill does not give verdicts about health, law, money, or safety.
 
-A signed-in account receives 50 free credits per day, reset at 00:00 Asia/Shanghai. One normal tool call costs 1 credit. Heavier chart tools cost 2 credits. Health checks and schema listing cost nothing. Paid plans and credit packs are available at `https://fengshui.tools`.
+Birth dates, birthplaces, and names are sent only when the chosen tool needs them.
 
-## Documentation languages
+## Languages
 
-`README.md` is the English source. `README.zh-CN.md` and `README.zh-TW.md` are written for their own readers rather than translated word by word. The `SKILL.md` body stays in English as the single instruction source, while its description and keyword list carry all three languages so that users can trigger it in any of them.
-
-## Scope
-
-Traditional divination is cultural reference. The skill tells the agent to report only the chart fields returned by the tools, to phrase conclusions as conditions, and to avoid verdicts about health, law, money, or safety. Birth dates and names are sent only when a chosen tool needs them.
+- [English](README.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-TW.md)
 
 ## License
 

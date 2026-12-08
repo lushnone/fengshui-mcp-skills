@@ -1,10 +1,8 @@
-# Tool catalog and trigger words
+# Supported tools
 
-This file maps user language to MCP endpoints. It lists tool names and purposes only. Parameter schemas must come from `tools/list` at runtime.
+Add the endpoints you need as MCP servers in your agent. Base URL: `https://fengshui.tools`.
 
-Base URL: `https://fengshui.tools`. Every endpoint is a separate MCP server.
-
-| Endpoint | Tools | Purpose | English triggers | 简体触发词 | 繁體觸發詞 |
+| Endpoint | Tools | What it does | English examples | 简体示例 | 繁體範例 |
 |---|---|---|---|---|---|
 | `/mcp/bazi` | `bazi_compute`, `bazi_reverse`, `bazi_luck`, `bazi_dayun`, `bazi_yunshi_curve` | Natal chart, reverse birth window, life phases, fortune curve | bazi, four pillars, ba zi chart, dayun, luck flow | 八字、八字排盘、四柱、生辰八字、大运、流年运势 | 八字、八字排盤、四柱、生辰八字、大運、流年運勢 |
 | `/mcp/liuyao` | `liuyao_compute` | Six Yao casting | liuyao, six yao, hexagram casting | 六爻、六爻起卦、纳甲筮法 | 六爻、六爻起卦、納甲筮法 |
@@ -23,12 +21,6 @@ Base URL: `https://fengshui.tools`. Every endpoint is a separate MCP server.
 | `/mcp/naming-generate` | `naming_generate` | Generate given-name candidates | chinese name generator, baby name, naming | 起名、取名、宝宝起名、中文名 | 取名、寶寶取名、中文名 |
 | `/mcp/naming-company` | `naming_company_score` | Score a company trade name | company name score, trade name | 公司起名、公司测名、字号 | 公司命名、公司測名、字號 |
 | `/mcp/naming-pen` | `naming_pen_generate` | Generate pen-name candidates | pen name, artistic name | 笔名、艺名 | 筆名、藝名 |
-| `/mcp/zhinian-gua` | `zhinian_annual_hexagram` | Annual hexagram for a signed historical year | annual hexagram, zhinian gua, year trigram | 值年卦、皇极经世、年卦 | 值年卦、皇極經世、年卦 |
+| `/mcp/zhinian-gua` | `zhinian_annual_hexagram` | Annual hexagram for a historical year | annual hexagram, zhinian gua, year trigram | 值年卦、皇极经世、年卦 | 值年卦、皇極經世、年卦 |
 
-## Routing notes
-
-- A request for a full BaZi reading usually needs `/mcp/bazi` first. Add `bazi_luck` or `bazi_dayun` only when the user asks about life phases or long term flow.
-- A Feng Shui question about a floor plan belongs to `fengshui_compute`. A question about a person's natal chart belongs to `/mcp/bazi`, not to the Feng Shui plate.
-- `bazi_reverse` works from pillars back to possible birth windows. It is not a natal chart calculator.
-- Some tools may be unavailable on the current plan. If a tool reports that it is unavailable, tell the user and choose a served alternative.
-- If the user asks about an interpretation rather than a calculation, use the skill to get the chart first, then explain it. Do not answer chart facts from memory.
+Some tools may be unavailable on your current plan. If a tool reports that it is unavailable, try another endpoint from this table.
