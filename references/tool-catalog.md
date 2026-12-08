@@ -1,6 +1,6 @@
 # Tool catalog and trigger words
 
-This file maps user language to MCP endpoints. It lists tool names and purposes only. Parameter schemas must come from `tools/list` at runtime, as stated in `fengshui-tools/docs/mcp.md`.
+This file maps user language to MCP endpoints. It lists tool names and purposes only. Parameter schemas must come from `tools/list` at runtime.
 
 Base URL: `https://fengshui.tools`. Every endpoint is a separate MCP server.
 
@@ -23,12 +23,12 @@ Base URL: `https://fengshui.tools`. Every endpoint is a separate MCP server.
 | `/mcp/naming-generate` | `naming_generate` | Generate given-name candidates | chinese name generator, baby name, naming | 起名、取名、宝宝起名、中文名 | 取名、寶寶取名、中文名 |
 | `/mcp/naming-company` | `naming_company_score` | Score a company trade name | company name score, trade name | 公司起名、公司测名、字号 | 公司命名、公司測名、字號 |
 | `/mcp/naming-pen` | `naming_pen_generate` | Generate pen-name candidates | pen name, artistic name | 笔名、艺名 | 筆名、藝名 |
-| `/mcp/zhinian-gua` | `zhinian_annual_hexagram` | Annual hexagram for a signed historical year | annual hexagram, zhinian gua, year trigram | 值年卦、皇極經世、年卦 | 值年卦、皇極經世、年卦 |
+| `/mcp/zhinian-gua` | `zhinian_annual_hexagram` | Annual hexagram for a signed historical year | annual hexagram, zhinian gua, year trigram | 值年卦、皇极经世、年卦 | 值年卦、皇極經世、年卦 |
 
 ## Routing notes
 
 - A request for a full BaZi reading usually needs `/mcp/bazi` first. Add `bazi_luck` or `bazi_dayun` only when the user asks about life phases or long term flow.
 - A Feng Shui question about a floor plan belongs to `fengshui_compute`. A question about a person's natal chart belongs to `/mcp/bazi`, not to the Feng Shui plate.
 - `bazi_reverse` works from pillars back to possible birth windows. It is not a natal chart calculator.
-- Named tools that are marked `LOCKED` in the Node manifest are placeholders at the current tier. Treat them as unavailable.
+- Some tools may be unavailable on the current plan. If a tool reports that it is unavailable, tell the user and choose a served alternative.
 - If the user asks about an interpretation rather than a calculation, use the skill to get the chart first, then explain it. Do not answer chart facts from memory.

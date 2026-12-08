@@ -1,6 +1,6 @@
-# OAuth 2.1 with PKCE
+# Signing in with OAuth 2.1 and PKCE
 
-The MCP endpoints use OAuth 2.1 with PKCE. There is no API key to copy into the client. The service is the OAuth authorization server, and Laravel Passport issues the tokens.
+The MCP endpoints use OAuth 2.1 with PKCE. There is no API key to copy into the client. The agent opens the sign-in page, the user approves the client, and the service returns a bearer token.
 
 ## Discovery
 
@@ -29,7 +29,7 @@ Content-Type: application/json
 }
 ```
 
-Alternatively, the operator can register a public client once with `php artisan passport:client --public --name="..."`. Use PKCE with the `S256` challenge method either way.
+Register a public client and use PKCE with the `S256` challenge method. A public client does not keep a client secret.
 
 ## Authorization
 
@@ -83,5 +83,5 @@ Initialize first, then call `tools/list` to read the current schemas, then `tool
 | 401 on `/mcp/*` | Missing or expired bearer token | Refresh the token, then retry `initialize` |
 | Unsupported grant type | Client registered as confidential | Register a public client with `token_endpoint_auth_method: none` |
 | Invalid `code_challenge` | Verifier and challenge do not match | Recompute challenge with S256 and restart authorization |
-| Tool returns a credits message | Daily free allowance used up | Tell the user, point to the pricing page, do not loop retries |
-| `LOCKED` tool returned | Tool not served at current tier | Treat it as unavailable, choose a served alternative |
+| Tool returns a credits message | Daily free allowance is used up | Tell the user, point to the site, do not loop retries |
+| Tool reports unavailable | Tool not served on the current plan | Tell the user and choose an alternative |

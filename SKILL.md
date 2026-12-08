@@ -6,7 +6,7 @@ description: |
   触发词（简体）：八字排盘、四柱、紫微斗数、奇门遁甲、六爻起卦、梅花易数、太乙、大六壬、小六壬、黄历、老黄历、风水罗盘、玄空飞星、八宅、紫白、康熙字典笔画、起名、测名、公司起名、笔名、值年卦。
   触发詞（繁體）：八字排盤、四柱、紫微斗數、奇門遁甲、六爻起卦、梅花易數、太乙、大六壬、小六壬、黃曆、農民曆、風水羅盤、玄空飛星、八宅、紫白、康熙字典筆畫、取名、測名、公司命名、筆名、值年卦。
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: voidforall
   license: free
   keywords:
@@ -42,7 +42,7 @@ metadata:
 
 # Feng Shui MCP
 
-This skill helps an AI agent use the free MCP services published by fengshui.tools. Each URL below is a separate MCP server. The tools are deterministic chart and divination calculators running locally at the service, not a Large Language Model reading your chart.
+This skill helps an agent use the free MCP services published at fengshui.tools. Each URL below is a separate MCP server. The tools return calculated chart data from the service.
 
 ## When to use
 
@@ -79,15 +79,15 @@ The full keyword map with three-language trigger words is in `references/tool-ca
 
 1. Decide which endpoint matches the question. Ask for missing inputs before calling, and tell the user which inputs the service needs.
 2. Authorize with OAuth 2.1 and PKCE. Steps and discovery URLs are in `references/oauth.md`. Send the access token as `Authorization: Bearer <token>`.
-3. Call `initialize` on `https://fengshui.tools/mcp/{slug}`, then `tools/list`. Use the returned `inputSchema` for the exact field names and types. Never rely on a hand-written parameter table, because the runtime manifest is the truth.
+3. Call `initialize` on `https://fengshui.tools/mcp/{slug}`, then `tools/list`. Use the returned `inputSchema` for the exact field names and types. Never rely on a hand-written parameter table, because the service is the source of truth.
 4. Call `tools/call` with the tool name and the collected arguments. One endpoint exposes only its own tools.
 5. Explain the returned data in the user's language. Report the inputs used, name the chart fields you actually received, and keep conclusions conditional. Do not invent numbers that the tool did not return.
 
 ## Credits
 
-A signed-in account receives 50 free credits every day, reset at 00:00 Asia/Shanghai. One normal `tools/call` costs 1 credit. `bazi_luck`, `bazi_dayun`, `bazi_yunshi_curve`, `ziwei_horoscope`, and `naming_generate` cost 2 credits. `mcp_ping`, `initialize`, and `tools/list` cost nothing. Paid plans and credit packs are described at `https://fengshui.tools`, and in the service documentation `docs/mcp-pricing.md`.
+A signed-in account receives 50 free credits every day, reset at 00:00 Asia/Shanghai. One normal `tools/call` costs 1 credit. `bazi_luck`, `bazi_dayun`, `bazi_yunshi_curve`, `ziwei_horoscope`, and `naming_generate` cost 2 credits. `mcp_ping`, `initialize`, and `tools/list` cost nothing. Paid plans and credit packs are described at `https://fengshui.tools`.
 
-If a tool returns a credit error, tell the user plainly that the daily free allowance is used up and point them to the pricing page. Do not retry the same call in a loop.
+If a tool returns a credit error, tell the user plainly that the daily free allowance is used up and point them to the site. Do not retry the same call in a loop.
 
 ## Safety and honesty
 
