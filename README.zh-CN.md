@@ -29,7 +29,17 @@ npx skills add lushnone/fengshui-mcp-skills --list
 npx skills use lushnone/fengshui-mcp-skills@fengshui-mcp
 ```
 
-不需要 API key。Agent 打开标准授权流程，用户确认后拿到 bearer token。
+## 安装后如何连接
+
+不需要 API key，三步完成：
+
+1. 在 Agent 里添加一个 MCP 服务，例如 `https://fengshui.tools/mcp/bazi`。客户端问授权方式时，选 OAuth 2.1 与 PKCE。
+2. Agent 会打开浏览器。用邮箱验证码登录，然后点「允许」确认这个客户端。
+3. 关掉浏览器回到 Agent，连接就完成了。Agent 能读到账号里的每日免费额度。
+
+支持动态注册的客户端会自己完成注册。如果你的客户端一定要填 client id，用它的 OAuth 登录选项让它自行注册即可。
+
+具体 discovery 地址与 token 端点见 `references/oauth.md`。
 
 ## 包含内容
 

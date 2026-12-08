@@ -83,6 +83,16 @@ The full keyword map with three-language trigger words is in `references/tool-ca
 4. Call `tools/call` with the tool name and the collected arguments. One endpoint exposes only its own tools.
 5. Explain the returned data in the user's language. Report the inputs used, name the chart fields you actually received, and keep conclusions conditional. Do not invent numbers that the tool did not return.
 
+## Explaining first connection
+
+When a user asks how to connect, give these three steps:
+
+1. Add an MCP server in the client, for example `https://fengshui.tools/mcp/bazi`. Choose OAuth 2.1 with PKCE if asked.
+2. The client opens a browser. The user signs in with the email code and chooses Allow.
+3. The user closes the browser and returns to the client. The connection is ready and no API key was copied.
+
+The client can read the account's daily free credits after connecting. Point the user to the README for the same steps in their language.
+
 ## Credits
 
 A signed-in account receives 50 free credits every day, reset at 00:00 Asia/Shanghai. One normal `tools/call` costs 1 credit. `bazi_luck`, `bazi_dayun`, `bazi_yunshi_curve`, `ziwei_horoscope`, and `naming_generate` cost 2 credits. `mcp_ping`, `initialize`, and `tools/list` cost nothing. Paid plans and credit packs are described at `https://fengshui.tools`.
