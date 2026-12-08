@@ -5,6 +5,8 @@ description: |
   Triggers (English): bazi chart, four pillars, chinese astrology, ziwei chart, qimen dunjia board, liuyao casting, meihua casting, taiyi shen shu, da liu ren, xiao liu ren, chinese almanac, huangli, feng shui compass, flying stars, bagua, kangxi strokes, chinese name generator, name score, annual hexagram.
   触发词（简体）：八字排盘、四柱、紫微斗数、奇门遁甲、六爻起卦、梅花易数、太乙、大六壬、小六壬、黄历、老黄历、风水罗盘、玄空飞星、八宅、紫白、康熙字典笔画、起名、测名、公司起名、笔名、值年卦。
   触发詞（繁體）：八字排盤、四柱、紫微斗數、奇門遁甲、六爻起卦、梅花易數、太乙、大六壬、小六壬、黃曆、農民曆、風水羅盤、玄空飛星、八宅、紫白、康熙字典筆畫、取名、測名、公司命名、筆名、值年卦。
+  トリガー（日本語）：八字、四柱推命、紫微斗数、奇門遁甲、六爻、梅花易数、太乙神数、大六壬、小六壬、黄暦、風水、風水盤、羅盤、玄空飛星、八宅、紫白、康熙字典の画数、姓名判断、命名、会社名、ペンネーム、値年卦。
+  트리거(한국어): 사주, 사주팔자, 만세력, 자미두수, 기문둔갑, 육효, 매화역수, 태을신수, 대육임, 소육임, 황력, 풍수, 나경, 현공비성, 팔택, 자백, 강희자전 획수, 작명, 이름 감정, 회사명, 필명, 치년괘.
 metadata:
   version: "1.1.0"
   author: voidforall

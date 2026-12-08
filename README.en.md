@@ -1,6 +1,6 @@
 # Feng Shui MCP Skill
 
-[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md)
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 A free skill for AI coding agents. It helps your agent answer questions about BaZi (four pillars), Zi Wei Dou Shu, Qi Men Dun Jia, Liu Yao, Mei Hua Yi Shu, Taiyi, Da Liu Ren, Xiao Liu Ren, the Chinese almanac, Feng Shui plates, Kangxi strokes, Chinese names, and annual hexagrams.
 

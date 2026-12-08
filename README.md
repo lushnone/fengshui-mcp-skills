@@ -1,6 +1,6 @@
 # 风水 MCP 技能
 
-[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md)
+[English](README.en.md) | [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 一个免费的 AI 编程助手技能。它能帮你用八字排盘、紫微斗数、奇门遁甲、六爻、梅花易数、太乙、大六壬、小六壬、黄历、风水盘、康熙字典笔画、中文起名和值年卦等工具。
 
