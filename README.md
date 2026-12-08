@@ -52,6 +52,10 @@ Traditional divination is cultural reference. The skill does not give verdicts a
 
 Birth dates, birthplaces, and names are sent only when the chosen tool needs them.
 
+## About
+
+This skill is maintained by Lushn (陆升), who studies traditional Chinese divination in the Shao lineage of Yijing scholarship. The line starts from Mei Hua Yi Shu and traces back to Shao Yong (Shao Kangjie, 1011–1077) of the Northern Song. In recent times it was taught and spread by Shao Weihua and Shao Weizhong, and Shao Gang is the contemporary heir of that line. The tools exist to set the methods of this lineage next to the classic texts, so a learner can check each step instead of memorising slogans.
+
 ## Languages
 
 - [English](README.md)
